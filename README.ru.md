@@ -15,7 +15,7 @@
 
 **Dotnet Pro Pack** — это набор расширений (extension pack) для Visual Studio Code, который
 собирает в одном месте всё необходимое для профессиональной .NET-разработки: C#, F#, MAUI,
-Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Tizen, .NET nanoFramework, .NET Aspire,
+Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire,
 контейнеры, работу с базами данных и API, GitHub workflow, удалённую разработку, AI-ассистентов,
 диаграммы и инструменты продуктивности.
 
@@ -63,6 +63,18 @@ Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Tizen, .NET nanoFramework, 
 | [Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc) | Visual Studio Tools for Unity: отладка и интеграция с Unity API |
 | [MonoGame](https://marketplace.visualstudio.com/items?itemName=r88.monogame) | Поддержка игрового фреймворка MonoGame |
 
+### 🧪 Разработка ОС (Cosmos)
+
+| Расширение | Описание |
+| --- | --- |
+| [Cosmos OS Development](https://github.com/CosmosOS/CosmosVsCodeExtension/releases) | Разработка ядра Cosmos OS с NativeAOT: шаблоны проектов, задачи сборки, отладчик |
+
+> ⚠️ **Cosmos OS Development не публикуется в VS Code Marketplace**, поэтому не устанавливается
+> вместе с набором автоматически. Скачайте актуальный `cosmos-vscode-*.vsix` из
+> [GitHub Releases](https://github.com/CosmosOS/CosmosVsCodeExtension/releases) и установите его
+> командой `code --install-extension cosmos-vscode-<version>.vsix` или через
+> **Extensions → ⋯ → Install from VSIX…**.
+
 ### ☁️ Облако, контейнеры и совместная работа
 
 | Расширение | Описание |
@@ -93,6 +105,7 @@ Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Tizen, .NET nanoFramework, 
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Работа с базами данных прямо в редакторе |
 | [Redis Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client) | Клиент Redis |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | Тестирование и отладка HTTP API |
+| [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Быстрый HTTP-клиент для `.http`-файлов: запросы через CodeLens, окружения, переменные, просмотр ответов |
 | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) | Подсветка и работа с CSV/TSV |
 | [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) | Исследование, преобразование и анализ табличных данных |
 | [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor) | Редактирование бинарных файлов в hex-режиме |

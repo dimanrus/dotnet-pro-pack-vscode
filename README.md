@@ -15,7 +15,7 @@
 
 **Dotnet Pro Pack** is an extension pack for Visual Studio Code that brings together everything
 you need for professional .NET development: C#, F#, MAUI, Avalonia, Uno Platform, OpenSilver,
-Unity, MonoGame, Tizen, .NET nanoFramework, .NET Aspire, containers, databases and APIs,
+Unity, MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire, containers, databases and APIs,
 GitHub workflows, remote development, AI assistants, diagrams, and productivity tools.
 
 > One click gives you a complete, consistent .NET development environment in VS Code —
@@ -62,6 +62,17 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | [Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc) | Visual Studio Tools for Unity: debugging and Unity API integration |
 | [MonoGame](https://marketplace.visualstudio.com/items?itemName=r88.monogame) | Support for the MonoGame game framework |
 
+### 🧪 OS development (Cosmos)
+
+| Extension | Description |
+| --- | --- |
+| [Cosmos OS Development](https://github.com/CosmosOS/CosmosVsCodeExtension/releases) | Cosmos OS kernel development with NativeAOT: project templates, build tasks, debugger |
+
+> ⚠️ **Cosmos OS Development is not published on the VS Code Marketplace**, so it is not installed
+> automatically with the pack. Download the latest `cosmos-vscode-*.vsix` from
+> [GitHub Releases](https://github.com/CosmosOS/CosmosVsCodeExtension/releases) and install it with
+> `code --install-extension cosmos-vscode-<version>.vsix` or via **Extensions → ⋯ → Install from VSIX…**.
+
 ### ☁️ Cloud, containers, and collaboration
 
 | Extension | Description |
@@ -92,6 +103,7 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Work with databases right inside the editor |
 | [Redis Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client) | Redis client |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | HTTP API testing and debugging |
+| [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Fast HTTP client for `.http` files: CodeLens requests, environments, variables, response viewer |
 | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) | CSV/TSV highlighting and tooling |
 | [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) | Explore, transform, and analyze tabular data |
 | [Hex Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor) | Hex editing for binary files |
