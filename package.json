@@ -2,7 +2,7 @@
   "name": "dotnet-pro-pack-vscode",
   "displayName": "Dotnet Pro Pack",
   "description": "Ultimate extension pack for .NET developers in Visual Studio Code: C#, MAUI, Avalonia, Uno Platform, Aspire, containers, databases, diagrams and productivity tools.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "publisher": "dimanrus",
   "license": "MIT",
   "private": true,
@@ -92,7 +92,8 @@
     "msrvida.vscode-sanddance",
     "pomdtr.excalidraw-editor",
     "FanaticPythoner.better-todo-tree",
-    "adpyke.codesnap"
+    "adpyke.codesnap",
+    "GiorgiDalakishvili.vscode-efcore-visualizer"
   ],
   "devDependencies": {
     "@vscode/vsce": "^4.1.0"
