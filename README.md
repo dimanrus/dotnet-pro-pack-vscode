@@ -15,7 +15,7 @@
 
 **Dotnet Pro Pack** is an extension pack for Visual Studio Code that brings together everything
 you need for professional .NET development: C#, F#, MAUI, Avalonia, Uno Platform, OpenSilver,
-Unity, MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire, containers, databases and APIs,
+MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire, containers, databases and APIs,
 GitHub workflows, remote development, AI assistants, diagrams, and productivity tools.
 
 > One click gives you a complete, consistent .NET development environment in VS Code —
@@ -59,7 +59,6 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 
 | Extension | Description |
 | --- | --- |
-| [Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc) | Visual Studio Tools for Unity: debugging and Unity API integration |
 | [MonoGame](https://marketplace.visualstudio.com/items?itemName=r88.monogame) | Support for the MonoGame game framework |
 
 ### 🧪 OS development (Cosmos)
@@ -101,7 +100,7 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | Extension | Description |
 | --- | --- |
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Work with databases right inside the editor |
-| [Redis Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client) | Redis client |
+| [Redis for VS Code](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode) | Redis client and database management |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | HTTP API testing and debugging |
 | [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Fast HTTP client for `.http` files: CodeLens requests, environments, variables, response viewer |
 | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) | CSV/TSV highlighting and tooling |

@@ -15,7 +15,7 @@
 
 **Dotnet Pro Pack** — это набор расширений (extension pack) для Visual Studio Code, который
 собирает в одном месте всё необходимое для профессиональной .NET-разработки: C#, F#, MAUI,
-Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire,
+Avalonia, Uno Platform, OpenSilver, MonoGame, Cosmos OS, Tizen, .NET nanoFramework, .NET Aspire,
 контейнеры, работу с базами данных и API, GitHub workflow, удалённую разработку, AI-ассистентов,
 диаграммы и инструменты продуктивности.
 
@@ -60,7 +60,6 @@ Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Cosmos OS, Tizen, .NET nano
 
 | Расширение | Описание |
 | --- | --- |
-| [Unity](https://marketplace.visualstudio.com/items?itemName=VisualStudioToolsForUnity.vstuc) | Visual Studio Tools for Unity: отладка и интеграция с Unity API |
 | [MonoGame](https://marketplace.visualstudio.com/items?itemName=r88.monogame) | Поддержка игрового фреймворка MonoGame |
 
 ### 🧪 Разработка ОС (Cosmos)
@@ -103,7 +102,7 @@ Avalonia, Uno Platform, OpenSilver, Unity, MonoGame, Cosmos OS, Tizen, .NET nano
 | Расширение | Описание |
 | --- | --- |
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Работа с базами данных прямо в редакторе |
-| [Redis Client](https://marketplace.visualstudio.com/items?itemName=cweijan.vscode-redis-client) | Клиент Redis |
+| [Redis for VS Code](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode) | Клиент Redis для работы с базами данных |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | Тестирование и отладка HTTP API |
 | [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Быстрый HTTP-клиент для `.http`-файлов: запросы через CodeLens, окружения, переменные, просмотр ответов |
 | [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) | Подсветка и работа с CSV/TSV |

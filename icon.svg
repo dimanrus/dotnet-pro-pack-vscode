@@ -1,133 +1,170 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <defs>
-    <linearGradient id="bgGrad" x1="0.08" y1="0" x2="0.92" y2="1">
-      <stop offset="0" stop-color="#6E4BF0"/>
-      <stop offset="0.5" stop-color="#4E1FB5"/>
-      <stop offset="1" stop-color="#250A56"/>
+    <!-- silhouette: continuous rounded corners -->
+    <path id="shape" d="M 512 100 C 771.5 100 822.23 104.89 870.67 153.33 C 919.11 201.77 924 252.5 924 512 C 924 771.5 919.11 822.23 870.67 870.67 C 822.23 919.11 771.5 924 512 924 C 252.5 924 201.77 919.11 153.33 870.67 C 104.89 822.23 100 771.5 100 512 C 100 252.5 104.89 201.77 153.33 153.33 C 201.77 104.89 252.5 100 512 100 Z"/>
+    <clipPath id="shapeClip">
+      <path d="M 512 100 C 771.5 100 822.23 104.89 870.67 153.33 C 919.11 201.77 924 252.5 924 512 C 924 771.5 919.11 822.23 870.67 870.67 C 822.23 919.11 771.5 924 512 924 C 252.5 924 201.77 919.11 153.33 870.67 C 104.89 822.23 100 771.5 100 512 C 100 252.5 104.89 201.77 153.33 153.33 C 201.77 104.89 252.5 100 512 100 Z"/>
+    </clipPath>
+
+    <linearGradient id="bgBase" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#8A5CFF"/>
+      <stop offset="0.45" stop-color="#5B24D9"/>
+      <stop offset="1" stop-color="#2B0A6B"/>
     </linearGradient>
-    <radialGradient id="bgGlow" cx="0.3" cy="0.18" r="0.8">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.20"/>
-      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    <radialGradient id="bgGlow" cx="0.5" cy="0.1" r="0.78">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.26"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.06"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="bgDepth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="0.34" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0.7" stop-color="#160038" stop-opacity="0"/>
+      <stop offset="1" stop-color="#14002F" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="0.38" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.10"/>
+    </linearGradient>
 
-    <linearGradient id="body" x1="0.1" y1="0" x2="0.9" y2="1">
+    <linearGradient id="bodyGrad" x1="0.08" y1="0" x2="0.92" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.42" stop-color="#F0EAFF"/>
-      <stop offset="1" stop-color="#C3B2EE"/>
+      <stop offset="0.45" stop-color="#F2EDFF"/>
+      <stop offset="1" stop-color="#C9B9F1"/>
     </linearGradient>
-    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="lidGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#E2D7FF"/>
+      <stop offset="1" stop-color="#E4DAFF"/>
     </linearGradient>
-    <linearGradient id="side" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#4B1FA8"/>
-      <stop offset="1" stop-color="#2A0B60"/>
+    <linearGradient id="sideGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4C1EAB"/>
+      <stop offset="1" stop-color="#26095C"/>
     </linearGradient>
-    <linearGradient id="handle" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#A98AFF"/>
-      <stop offset="1" stop-color="#43128F"/>
+    <linearGradient id="handleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B79CFF"/>
+      <stop offset="1" stop-color="#451495"/>
     </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="0.2" y2="1">
-      <stop offset="0" stop-color="#FBFBFE"/>
-      <stop offset="0.5" stop-color="#D3D8E6"/>
-      <stop offset="1" stop-color="#A8AFC4"/>
+    <linearGradient id="feetGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5624A0"/>
+      <stop offset="1" stop-color="#2C0A66"/>
     </linearGradient>
-    <linearGradient id="plate" x1="0.1" y1="0" x2="0.9" y2="1">
-      <stop offset="0" stop-color="#8B5CF6"/>
+    <linearGradient id="metalGrad" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0" stop-color="#FDFDFF"/>
+      <stop offset="0.5" stop-color="#D7DCE9"/>
+      <stop offset="1" stop-color="#AAB1C6"/>
+    </linearGradient>
+    <linearGradient id="plateGrad" x1="0.08" y1="0" x2="0.92" y2="1">
+      <stop offset="0" stop-color="#8E60FF"/>
       <stop offset="0.55" stop-color="#6D28D9"/>
-      <stop offset="1" stop-color="#42148F"/>
+      <stop offset="1" stop-color="#3F1188"/>
     </linearGradient>
-    <linearGradient id="ink" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="inkGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="0.6" stop-color="#F2ECFF"/>
-      <stop offset="1" stop-color="#D6C8FF"/>
+      <stop offset="0.6" stop-color="#F3EEFF"/>
+      <stop offset="1" stop-color="#D9CBFF"/>
     </linearGradient>
 
-    <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="26"/>
+    <filter id="iconShadow" x="-20%" y="-20%" width="140%" height="145%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="softShadow" x="-40%" y="-120%" width="180%" height="340%">
+      <feGaussianBlur stdDeviation="24"/>
     </filter>
     <filter id="tinyBlur" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="7"/>
     </filter>
   </defs>
 
+  <!-- icon shadow -->
+  <path d="M 512 100 C 771.5 100 822.23 104.89 870.67 153.33 C 919.11 201.77 924 252.5 924 512 C 924 771.5 919.11 822.23 870.67 870.67 C 822.23 919.11 771.5 924 512 924 C 252.5 924 201.77 919.11 153.33 870.67 C 104.89 822.23 100 771.5 100 512 C 100 252.5 104.89 201.77 153.33 153.33 C 201.77 104.89 252.5 100 512 100 Z"
+        fill="#1C0538" fill-opacity="0.42" filter="url(#iconShadow)" transform="translate(0, 18)"/>
+
   <!-- background -->
+  <g clip-path="url(#shapeClip)">
+    <rect x="100" y="100" width="824" height="824" fill="url(#bgBase)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#bgGlow)"/>
+    <rect x="100" y="100" width="824" height="824" fill="url(#bgDepth)"/>
+    <ellipse cx="470" cy="250" rx="430" ry="230" fill="#FFFFFF" fill-opacity="0.10"
+             filter="url(#softShadow)" transform="translate(0,-90)"/>
+  </g>
+
+  <!-- rim and inner highlight -->
+  <path d="M 512 100 C 771.5 100 822.23 104.89 870.67 153.33 C 919.11 201.77 924 252.5 924 512 C 924 771.5 919.11 822.23 870.67 870.67 C 822.23 919.11 771.5 924 512 924 C 252.5 924 201.77 919.11 153.33 870.67 C 104.89 822.23 100 771.5 100 512 C 100 252.5 104.89 201.77 153.33 153.33 C 201.77 104.89 252.5 100 512 100 Z"
+        fill="none" stroke="url(#rimGrad)" stroke-width="6"/>
+  <path d="M 512 100 C 771.5 100 822.23 104.89 870.67 153.33 C 919.11 201.77 924 252.5 924 512 C 924 771.5 919.11 822.23 870.67 870.67 C 822.23 919.11 771.5 924 512 924 C 252.5 924 201.77 919.11 153.33 870.67 C 104.89 822.23 100 771.5 100 512 C 100 252.5 104.89 201.77 153.33 153.33 C 201.77 104.89 252.5 100 512 100 Z"
+        fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2.5"
+        transform="translate(512 512) scale(0.988) translate(-512 -512)"/>
+
+  <!-- briefcase -->
   <g>
-    <rect x="40" y="40" width="944" height="944" rx="216" fill="url(#bgGrad)"/>
-    <rect x="40" y="40" width="944" height="944" rx="216" fill="url(#bgGlow)"/>
-    <rect x="44" y="44" width="936" height="936" rx="212" fill="none"
-          stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="6"/>
-  </g>
+    <!-- ground shadow -->
+    <ellipse cx="512" cy="790" rx="284" ry="34" fill="#120029" fill-opacity="0.5"
+             filter="url(#softShadow)"/>
 
-  <!-- ground shadow -->
-  <ellipse cx="522" cy="788" rx="286" ry="40" fill="#10002B" fill-opacity="0.5"
-           filter="url(#softShadow)"/>
+    <!-- feet -->
+    <rect x="300" y="722" width="96" height="56" rx="20" fill="url(#feetGrad)"/>
+    <rect x="628" y="722" width="96" height="56" rx="20" fill="url(#feetGrad)"/>
 
-  <!-- feet -->
-  <g fill="#3A1379">
-    <rect x="300" y="726" width="92" height="52" rx="18"/>
-    <rect x="632" y="726" width="92" height="52" rx="18"/>
-  </g>
+    <!-- depth -->
+    <rect x="246" y="402" width="560" height="358" rx="54" fill="url(#sideGrad)"/>
 
-  <!-- extruded side (depth) -->
-  <rect x="244" y="400" width="560" height="364" rx="44" fill="url(#side)"/>
+    <!-- handle -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 404 426 V 372 A 108 108 0 0 1 620 372 V 426"
+            stroke="#2B0B63" stroke-width="42"/>
+      <path d="M 404 426 V 372 A 108 108 0 0 1 620 372 V 426"
+            stroke="url(#handleGrad)" stroke-width="32"/>
+      <path d="M 408 374 A 104 104 0 0 1 616 374"
+            stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="9"/>
+    </g>
 
-  <!-- handle -->
-  <g fill="none" stroke-linecap="round">
-    <path d="M 400 422 V 366 A 112 112 0 0 1 624 366 V 422"
-          stroke="#2A0B60" stroke-width="42"/>
-    <path d="M 400 422 V 366 A 112 112 0 0 1 624 366 V 422"
-          stroke="url(#handle)" stroke-width="32"/>
-    <path d="M 402 372 A 110 110 0 0 1 622 372"
-          stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="9"/>
-  </g>
+    <!-- body -->
+    <rect x="232" y="384" width="560" height="360" rx="54" fill="url(#bodyGrad)"/>
+    <rect x="232" y="384" width="560" height="360" rx="54" fill="none"
+          stroke="#7A5BC2" stroke-opacity="0.32" stroke-width="4"/>
 
-  <!-- body -->
-  <rect x="232" y="384" width="560" height="364" rx="44" fill="url(#body)"/>
-  <rect x="232" y="384" width="560" height="364" rx="44" fill="none"
-        stroke="#7C5FBF" stroke-opacity="0.35" stroke-width="4"/>
+    <!-- lid -->
+    <path d="M 232 438 A 54 54 0 0 1 286 384 H 738 A 54 54 0 0 1 792 438 V 486 H 232 Z"
+          fill="url(#lidGrad)"/>
+    <path d="M 232 438 A 54 54 0 0 1 286 384 H 738 A 54 54 0 0 1 792 438"
+          fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="7"/>
+    <rect x="240" y="486" width="544" height="6" fill="#8E77C9" fill-opacity="0.42"/>
+    <rect x="240" y="494" width="544" height="4" fill="#FFFFFF" fill-opacity="0.55"/>
 
-  <!-- lid -->
-  <path d="M 232 428 A 44 44 0 0 1 276 384 H 748 A 44 44 0 0 1 792 428 V 478 H 232 Z"
-        fill="url(#lid)"/>
-  <path d="M 232 428 A 44 44 0 0 1 276 384 H 748 A 44 44 0 0 1 792 428"
-        fill="none" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="7"/>
-  <rect x="240" y="478" width="544" height="6" fill="#8E77C9" fill-opacity="0.45"/>
-  <rect x="240" y="486" width="544" height="4" fill="#FFFFFF" fill-opacity="0.55"/>
+    <!-- rivets -->
+    <g>
+      <circle cx="292" cy="414" r="11" fill="#DDD3FA"/>
+      <circle cx="292" cy="414" r="4.5" fill="#9B87CF" fill-opacity="0.8"/>
+      <circle cx="732" cy="414" r="11" fill="#DDD3FA"/>
+      <circle cx="732" cy="414" r="4.5" fill="#9B87CF" fill-opacity="0.8"/>
+    </g>
 
-  <!-- rivets -->
-  <g>
-    <circle cx="292" cy="412" r="12" fill="#D8CCF8"/>
-    <circle cx="292" cy="412" r="5" fill="#9B87CF" fill-opacity="0.8"/>
-    <circle cx="732" cy="412" r="12" fill="#D8CCF8"/>
-    <circle cx="732" cy="412" r="5" fill="#9B87CF" fill-opacity="0.8"/>
-  </g>
+    <!-- latch -->
+    <g>
+      <rect x="470" y="440" width="84" height="96" rx="24" fill="#2A0B60" fill-opacity="0.35"
+            filter="url(#tinyBlur)" transform="translate(0, 8)"/>
+      <rect x="470" y="440" width="84" height="96" rx="24" fill="url(#metalGrad)"/>
+      <rect x="470" y="440" width="84" height="96" rx="24" fill="none"
+            stroke="#8D93A8" stroke-opacity="0.65" stroke-width="3"/>
+      <rect x="502" y="470" width="20" height="30" rx="10" fill="#414759" fill-opacity="0.85"/>
+      <rect x="476" y="446" width="72" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.55"/>
+    </g>
 
-  <!-- latch -->
-  <g>
-    <rect x="470" y="440" width="84" height="96" rx="24" fill="#2A0B60" fill-opacity="0.35"
-          filter="url(#tinyBlur)" transform="translate(0, 8)"/>
-    <rect x="470" y="440" width="84" height="96" rx="24" fill="url(#metal)"/>
-    <rect x="470" y="440" width="84" height="96" rx="24" fill="none"
-          stroke="#8D93A8" stroke-opacity="0.65" stroke-width="3"/>
-    <rect x="502" y="470" width="20" height="30" rx="10" fill="#414759" fill-opacity="0.85"/>
-    <rect x="476" y="446" width="72" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.55"/>
-  </g>
+    <!-- name plate -->
+    <g>
+      <rect x="288" y="524" width="448" height="188" rx="34" fill="#2A0B60" fill-opacity="0.30"
+            filter="url(#tinyBlur)" transform="translate(0, 7)"/>
+      <rect x="288" y="524" width="448" height="188" rx="34" fill="url(#plateGrad)"/>
+      <rect x="288" y="524" width="448" height="188" rx="34" fill="none"
+            stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
+      <rect x="304" y="538" width="416" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.12"/>
 
-  <!-- name plate -->
-  <g>
-    <rect x="288" y="524" width="448" height="188" rx="32" fill="#2A0B60" fill-opacity="0.30"
-          filter="url(#tinyBlur)" transform="translate(0, 7)"/>
-    <rect x="288" y="524" width="448" height="188" rx="32" fill="url(#plate)"/>
-    <rect x="288" y="524" width="448" height="188" rx="32" fill="none"
-          stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="3"/>
-    <rect x="304" y="538" width="416" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.10"/>
-
-    <text x="512" y="654" font-family="DejaVu Sans, Segoe UI, sans-serif" font-weight="700"
-          font-size="130" letter-spacing="2" text-anchor="middle"
-          fill="#1C0440" fill-opacity="0.55" filter="url(#tinyBlur)" transform="translate(0, 6)">.NET</text>
-    <text x="512" y="648" font-family="DejaVu Sans, Segoe UI, sans-serif" font-weight="700"
-          font-size="130" letter-spacing="2" text-anchor="middle" fill="url(#ink)">.NET</text>
+      <text x="512" y="654" font-family="DejaVu Sans, Segoe UI, sans-serif" font-weight="700"
+            font-size="130" letter-spacing="2" text-anchor="middle"
+            fill="#1C0440" fill-opacity="0.55" filter="url(#tinyBlur)" transform="translate(0, 6)">.NET</text>
+      <text x="512" y="648" font-family="DejaVu Sans, Segoe UI, sans-serif" font-weight="700"
+            font-size="130" letter-spacing="2" text-anchor="middle" fill="url(#inkGrad)">.NET</text>
+    </g>
   </g>
 </svg>
