@@ -50,7 +50,7 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | [Avalonia](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.vscode-avalonia) | Avalonia UI and XAML support |
 | [Uno Platform](https://marketplace.visualstudio.com/items?itemName=unoplatform.vscode) | Build applications with Uno Platform |
 | [OpenSilver](https://marketplace.visualstudio.com/items?itemName=userware.vscode-opensilver) | OpenSilver development (WPF/XAML for WebAssembly) |
-| [Caspian Emulator](https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-emulator) | Mobile device emulation for development |
+| [Android Toolbox](https://marketplace.visualstudio.com/items?itemName=dimanrus.android-toolbox) | Android devices, emulators, and ADB tools for development |
 | [Tizen C#](https://marketplace.visualstudio.com/items?itemName=tizen.vscode-tizen-csharp) | C# development for the Tizen platform |
 | [Tizen Profiler](https://marketplace.visualstudio.com/items?itemName=TizenProfiler.tmp-vscode-ext) | Profiling Tizen applications |
 | [nanoFramework](https://marketplace.visualstudio.com/items?itemName=nanoframework.vscode-nanoframework) | .NET nanoFramework development for microcontrollers |
@@ -77,6 +77,7 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | Extension | Description |
 | --- | --- |
 | [.NET Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode) | .NET Aspire support: orchestration, dashboard, services |
+| [Docker](https://marketplace.visualstudio.com/items?itemName=docker.docker) | Build, run, and debug Docker containers and Compose files |
 | [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers) | Containers and Dev Containers |
 | [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) | Real-time collaborative editing and debugging |
 | [NuGet Workbench](https://marketplace.visualstudio.com/items?itemName=nuget-workbench.nuget-workbench) | NuGet package management |
@@ -100,6 +101,7 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 | Extension | Description |
 | --- | --- |
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Work with databases right inside the editor |
+| [EF Core Visualizer](https://marketplace.visualstudio.com/items?itemName=GiorgiDalakishvili.vscode-efcore-visualizer) | Visualize EF Core models and database schemas |
 | [Redis for VS Code](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode) | Redis client and database management |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | HTTP API testing and debugging |
 | [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Fast HTTP client for `.http` files: CodeLens requests, environments, variables, response viewer |
@@ -138,5 +140,5 @@ GitHub workflows, remote development, AI assistants, diagrams, and productivity 
 - Visual Studio Code **1.105.0** or newer.
 - Some extensions may require the [.NET SDK](https://dotnet.microsoft.com/download) and
   the corresponding workloads (for example, `.NET MAUI`).
-- Individual extensions (Tizen, nanoFramework, Caspian Emulator) may have their own
+- Individual extensions (Tizen, nanoFramework, Android Toolbox) may have their own
   system requirements — see their documentation.

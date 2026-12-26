@@ -2,7 +2,7 @@
   "name": "dotnet-pro-pack-vscode",
   "displayName": "Dotnet Pro Pack",
   "description": "Ultimate extension pack for .NET developers in Visual Studio Code: C#, MAUI, Avalonia, Uno Platform, Aspire, containers, databases, diagrams and productivity tools.",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "publisher": "dimanrus",
   "license": "MIT",
   "private": true,
@@ -67,7 +67,7 @@
     "unoplatform.vscode",
     "DBCode.dbcode",
     "r88.monogame",
-    "CaspianTools.caspian-emulator",
+    "dimanrus.android-toolbox",
     "ms-azuretools.vscode-containers",
     "ms-vscode-remote.remote-ssh",
     "ms-vscode.remote-explorer",
@@ -91,7 +91,8 @@
     "pomdtr.excalidraw-editor",
     "FanaticPythoner.better-todo-tree",
     "adpyke.codesnap",
-    "GiorgiDalakishvili.vscode-efcore-visualizer"
+    "GiorgiDalakishvili.vscode-efcore-visualizer",
+    "docker.docker"
   ],
   "devDependencies": {
     "@vscode/vsce": "^4.1.0"

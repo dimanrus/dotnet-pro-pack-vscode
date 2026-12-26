@@ -51,7 +51,7 @@ Avalonia, Uno Platform, OpenSilver, MonoGame, Cosmos OS, Tizen, .NET nanoFramewo
 | [Avalonia](https://marketplace.visualstudio.com/items?itemName=AvaloniaTeam.vscode-avalonia) | Поддержка Avalonia UI и XAML |
 | [Uno Platform](https://marketplace.visualstudio.com/items?itemName=unoplatform.vscode) | Разработка приложений на Uno Platform |
 | [OpenSilver](https://marketplace.visualstudio.com/items?itemName=userware.vscode-opensilver) | Разработка на OpenSilver (WPF/XAML для WebAssembly) |
-| [Caspian Emulator](https://marketplace.visualstudio.com/items?itemName=CaspianTools.caspian-emulator) | Эмуляция мобильных устройств для разработки |
+| [Android Toolbox](https://marketplace.visualstudio.com/items?itemName=dimanrus.android-toolbox) | Инструменты для работы с Android-устройствами, эмуляторами и ADB |
 | [Tizen C#](https://marketplace.visualstudio.com/items?itemName=tizen.vscode-tizen-csharp) | Разработка на C# для платформы Tizen |
 | [Tizen Profiler](https://marketplace.visualstudio.com/items?itemName=TizenProfiler.tmp-vscode-ext) | Профилирование Tizen-приложений |
 | [nanoFramework](https://marketplace.visualstudio.com/items?itemName=nanoframework.vscode-nanoframework) | Разработка на .NET nanoFramework для микроконтроллеров |
@@ -79,6 +79,7 @@ Avalonia, Uno Platform, OpenSilver, MonoGame, Cosmos OS, Tizen, .NET nanoFramewo
 | Расширение | Описание |
 | --- | --- |
 | [.NET Aspire](https://marketplace.visualstudio.com/items?itemName=microsoft-aspire.aspire-vscode) | Поддержка .NET Aspire: оркестрация, дашборд, сервисы |
+| [Docker](https://marketplace.visualstudio.com/items?itemName=docker.docker) | Сборка, запуск и отладка Docker-контейнеров и Compose-файлов |
 | [Container Tools](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-containers) | Работа с контейнерами и Dev Containers |
 | [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) | Совместное редактирование и отладка в реальном времени |
 | [NuGet Workbench](https://marketplace.visualstudio.com/items?itemName=nuget-workbench.nuget-workbench) | Управление пакетами NuGet |
@@ -102,6 +103,7 @@ Avalonia, Uno Platform, OpenSilver, MonoGame, Cosmos OS, Tizen, .NET nanoFramewo
 | Расширение | Описание |
 | --- | --- |
 | [DBCode](https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode) | Работа с базами данных прямо в редакторе |
+| [EF Core Visualizer](https://marketplace.visualstudio.com/items?itemName=GiorgiDalakishvili.vscode-efcore-visualizer) | Визуализация моделей EF Core и схем баз данных |
 | [Redis for VS Code](https://marketplace.visualstudio.com/items?itemName=Redis.redis-for-vscode) | Клиент Redis для работы с базами данных |
 | [Postman for VS Code](https://marketplace.visualstudio.com/items?itemName=Postman.postman-for-vscode) | Тестирование и отладка HTTP API |
 | [HTTP Pulse](https://marketplace.visualstudio.com/items?itemName=dimanrus.http-pulse-vscode) | Быстрый HTTP-клиент для `.http`-файлов: запросы через CodeLens, окружения, переменные, просмотр ответов |
@@ -140,5 +142,5 @@ Avalonia, Uno Platform, OpenSilver, MonoGame, Cosmos OS, Tizen, .NET nanoFramewo
 - Visual Studio Code **1.105.0** или новее.
 - Некоторые расширения могут требовать установленный [.NET SDK](https://dotnet.microsoft.com/download)
   и соответствующие workload-и (например, `.NET MAUI`).
-- Отдельные расширения (Tizen, nanoFramework, Caspian Emulator) могут иметь собственные
+- Отдельные расширения (Tizen, nanoFramework, Android Toolbox) могут иметь собственные
   системные требования — см. их документацию.
